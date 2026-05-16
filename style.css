@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Feature cards */
+.feature-card {
+  padding: 30px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Hero image hover */
+img {
+  transition: 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+}

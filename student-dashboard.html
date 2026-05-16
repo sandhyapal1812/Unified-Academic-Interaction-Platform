@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>UAIP | Student Dashboard</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      font-family: Inter, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<div class="flex min-h-screen">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="hidden md:flex w-64 bg-white border-r border-slate-200 flex-col shadow-sm">
+
+    <!-- Logo -->
+    <div class="px-8 py-6 border-b border-slate-200">
+      <h1 class="text-2xl font-bold text-indigo-600">
+        UAIP
+      </h1>
+      <p class="text-sm text-slate-500 mt-1">
+        Student Portal
+      </p>
+    </div>
+
+    <!-- Menu -->
+    <nav class="flex-1 px-4 py-6 space-y-2">
+
+      <a href="#"
+         class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-medium">
+        📊 Dashboard
+      </a>
+
+      <a href="#"
+         class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-100 transition">
+        📅 All Events
+      </a>
+
+      <a href="#"
+         class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-100 transition">
+        🔖 Saved Events
+      </a>
+
+      <a href="#"
+         class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-100 transition">
+        👤 Profile
+      </a>
+
+      <a href="#"
+         class="flex items-center gap-3 px-4 py-3 rounded-xl text-red-500 hover:bg-red-50 transition">
+        🚪 Logout
+      </a>
+
+    </nav>
+  </aside>
+
+
+  <!-- ================= MAIN ================= -->
+  <main class="flex-1">
+
+    <!-- Top Navbar -->
+    <header class="bg-white border-b border-slate-200 px-6 py-4 flex justify-between items-center sticky top-0 z-30">
+
+      <h2 class="text-xl font-semibold">
+        Student Dashboard
+      </h2>
+
+      <div class="flex items-center gap-4">
+        <button class="bg-indigo-100 text-indigo-600 px-4 py-2 rounded-xl hover:bg-indigo-200 transition">
+          Notifications
+        </button>
+
+        <div class="w-10 h-10 rounded-full bg-indigo-600 text-white flex items-center justify-center font-semibold">
+          S
+        </div>
+      </div>
+
+    </header>
+
+
+    <!-- Content -->
+    <section class="p-6">
+
+      <!-- Welcome -->
+      <div class="mb-8">
+        <h3 class="text-3xl font-bold mb-2">
+          Welcome Back 👋
+        </h3>
+        <p class="text-slate-500">
+          Discover academic events tailored for you.
+        </p>
+      </div>
+
+
+      <!-- Search + Filter -->
+      <div class="flex flex-col md:flex-row gap-4 mb-8">
+
+        <input
+          type="text"
+          placeholder="Search events..."
+          class="flex-1 px-5 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        >
+
+        <select
+          class="px-5 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white"
+        >
+          <option>All Categories</option>
+          <option>Workshop</option>
+          <option>Seminar</option>
+          <option>Hackathon</option>
+          <option>Internship</option>
+        </select>
+
+      </div>
+
+
+      <!-- Event Cards -->
+      <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+
+        <!-- CARD 1 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition p-6">
+
+          <div class="flex justify-between mb-4">
+            <span class="bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full text-sm">
+              Workshop
+            </span>
+
+            <button class="text-slate-400 hover:text-indigo-600">
+              🔖
+            </button>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-2">
+            AI & Machine Learning Bootcamp
+          </h3>
+
+          <p class="text-slate-500 text-sm mb-4">
+            ABC Engineering College
+          </p>
+
+          <div class="space-y-2 text-sm text-slate-600 mb-4">
+            <p>📅 15 May 2026</p>
+            <p>⏰ 10:00 AM</p>
+            <p>📍 Auditorium Hall</p>
+          </div>
+
+          <p class="text-slate-500 mb-5">
+            Learn practical AI skills through expert-led sessions.
+          </p>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            View Details
+          </button>
+
+        </div>
+
+
+        <!-- CARD 2 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition p-6">
+
+          <div class="flex justify-between mb-4">
+            <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">
+              Seminar
+            </span>
+
+            <button class="text-slate-400 hover:text-indigo-600">
+              🔖
+            </button>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-2">
+            Career Guidance Session
+          </h3>
+
+          <p class="text-slate-500 text-sm mb-4">
+            XYZ University
+          </p>
+
+          <div class="space-y-2 text-sm text-slate-600 mb-4">
+            <p>📅 18 May 2026</p>
+            <p>⏰ 2:00 PM</p>
+            <p>📍 Seminar Hall</p>
+          </div>
+
+          <p class="text-slate-500 mb-5">
+            Industry experts discuss future career opportunities.
+          </p>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            View Details
+          </button>
+
+        </div>
+
+
+        <!-- CARD 3 -->
+        <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition p-6">
+
+          <div class="flex justify-between mb-4">
+            <span class="bg-pink-100 text-pink-600 px-3 py-1 rounded-full text-sm">
+              Hackathon
+            </span>
+
+            <button class="text-slate-400 hover:text-indigo-600">
+              🔖
+            </button>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-2">
+            National Coding Challenge
+          </h3>
+
+          <p class="text-slate-500 text-sm mb-4">
+            Tech Institute
+          </p>
+
+          <div class="space-y-2 text-sm text-slate-600 mb-4">
+            <p>📅 25 May 2026</p>
+            <p>⏰ 9:00 AM</p>
+            <p>📍 Online</p>
+          </div>
+
+          <p class="text-slate-500 mb-5">
+            Compete with students nationwide and win prizes.
+          </p>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            View Details
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+</body>
+</html>

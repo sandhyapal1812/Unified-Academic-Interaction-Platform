@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UAIP | Unified Academic Interaction Platform</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html{
+      scroll-behavior:smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-50 backdrop-blur-lg bg-white/80 border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <div class="text-2xl font-bold text-indigo-600">
+      UAIP
+    </div>
+
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="#" class="hover:text-indigo-600 transition">Home</a>
+      <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+      <a href="login.html" class="hover:text-indigo-600 transition">Login</a>
+
+      <a href="signup.html"
+         class="bg-indigo-600 text-white px-5 py-2 rounded-xl hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+        Sign Up
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="py-20 px-6">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- Left -->
+    <div>
+      <p class="text-indigo-600 font-semibold mb-4">
+        Academic Event Management Platform
+      </p>
+
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+        Never Miss an
+        <span class="text-indigo-600">
+          Academic Opportunity
+        </span>
+      </h1>
+
+      <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+        UAIP connects students, colleges, and administrators on a single
+        intelligent platform to discover, publish, and manage academic
+        events effortlessly.
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="signup.html"
+           class="bg-indigo-600 text-white px-7 py-3 rounded-xl shadow-lg shadow-indigo-200 hover:bg-indigo-700 transition">
+          Get Started
+        </a>
+
+        <a href="#features"
+           class="border border-slate-300 px-7 py-3 rounded-xl hover:bg-white transition">
+          Explore Events
+        </a>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="bg-gradient-to-br from-indigo-100 to-slate-100 rounded-3xl h-[400px] flex items-center justify-center shadow-xl">
+      <div class="text-center">
+        <div class="text-7xl mb-4">🎓</div>
+        <p class="text-slate-500">
+          Professional Illustration Placeholder
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-20 px-6 bg-white">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-14">
+      <h2 class="text-4xl font-bold mb-4">
+        Premium Features
+      </h2>
+      <p class="text-slate-600">
+        Designed for Students, Colleges, and Administrators
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card -->
+      <div class="bg-slate-50 rounded-2xl p-8 shadow-sm hover:shadow-xl transition">
+        <div class="text-4xl mb-5">🔍</div>
+        <h3 class="text-xl font-semibold mb-3">
+          Event Discovery for Students
+        </h3>
+        <p class="text-slate-600">
+          Browse upcoming workshops, seminars, internships,
+          and competitions in one place.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-slate-50 rounded-2xl p-8 shadow-sm hover:shadow-xl transition">
+        <div class="text-4xl mb-5">🏫</div>
+        <h3 class="text-xl font-semibold mb-3">
+          Event Publishing for Colleges
+        </h3>
+        <p class="text-slate-600">
+          Easily publish and manage academic opportunities
+          for wider student engagement.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-slate-50 rounded-2xl p-8 shadow-sm hover:shadow-xl transition">
+        <div class="text-4xl mb-5">✅</div>
+        <h3 class="text-xl font-semibold mb-3">
+          Admin Verification
+        </h3>
+        <p class="text-slate-600">
+          Secure approval workflow to maintain authenticity
+          and trust across the platform.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENEFITS ================= -->
+<section class="py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold mb-4">
+        Why Use UAIP?
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+
+      <div class="p-6">
+        <div class="text-4xl mb-4">⚡</div>
+        <h3 class="font-semibold text-lg mb-2">Fast Access</h3>
+        <p class="text-slate-600">
+          Quickly discover events matching your interests.
+        </p>
+      </div>
+
+      <div class="p-6">
+        <div class="text-4xl mb-4">🔒</div>
+        <h3 class="font-semibold text-lg mb-2">Secure Platform</h3>
+        <p class="text-slate-600">
+          Verified institutions and admin moderation.
+        </p>
+      </div>
+
+      <div class="p-6">
+        <div class="text-4xl mb-4">📈</div>
+        <h3 class="font-semibold text-lg mb-2">Better Opportunities</h3>
+        <p class="text-slate-600">
+          Never miss seminars, hackathons, or workshops.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-slate-900 text-slate-300 py-10 px-6">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6">
+
+    <div>
+      <h3 class="text-white text-xl font-bold mb-2">
+        UAIP
+      </h3>
+      <p>
+        Unified Academic Interaction Platform
+      </p>
+    </div>
+
+    <div class="space-y-2">
+      <a href="#" class="block hover:text-white">Home</a>
+      <a href="#features" class="block hover:text-white">Features</a>
+      <a href="login.html" class="block hover:text-white">Login</a>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-8 text-slate-500 text-sm">
+    © 2026 UAIP. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
